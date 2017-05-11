@@ -10,6 +10,7 @@ Mivel a projektben lévő osztályok nagy része használja a UnityEngine namesp
 Unity editort megnyitva a Window/Editor Test Runner-t kiválasztva hozzáférünk az alábbi felülethez:
 
 ![Editor test runner window](http://i.imgur.com/6e5G1n9.png)
+
 Itt tudjuk futtatni a teszteket manuálisan, de ha a jobb felső sarokban lévő ikonra kattintunk a felugró menüben a "Run on recompilation"-t kiválasztva beállíthatjuk, hogy automatikusan lefussanak.
 
 ![](http://i.imgur.com/8WxSYBM.png)
