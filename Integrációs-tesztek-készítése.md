@@ -11,4 +11,5 @@ A Pursuer-hez hozzáadtam az AutonomousVehicle2D és SteerForPursuit2D komponens
 Hozzáadtam még egy RigidBody2D-t és egy CircelCollider2D-t, hogy az ütközés detektálás működjön.
 
 A "Run All"-ra kattintva elindul a teszt környezetünk, a Pursuer oda megy a target-hez, a test sikeresen lefut:
+
 ![](http://i.imgur.com/WLBhMud.png)
