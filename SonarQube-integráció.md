@@ -22,9 +22,13 @@ paranccsal hozzáadtam a .yml file-hoz a megfelelő secretet.
 Az organization-t kimásoltam a SonarQube megfelelő oldaláról(fentebb irtam már róla), majd elkészitettem a végleges travis.yml file-t:
 
 ![Elölnézet](http://imgur.com/Z8vPGPi.png)
+
+
 **SonarQube On-premise integráció**
 Ahoz hogy On-premise tudjuk futtatni a SonarQube-ot, szükség volt egy SonarQube service-re ami fut a gépen. Ez kipublikálja alapértelmezetten a localhost:9000 cimre a sonarQube UI-át. Emellett interface-t biztosit az analyzereknek, hogy publikálhassák a kódról szerzett tudást.
+
 Miután elkészitettem a service-t kellett egy C# analyzer, amit feltelepitettem a gépre. Már csak pár konfigurációs lépésre volt szükség, amit egy előre elkészitett file-ba kellett kitölteni.
+
 Ez a sonar-project.properties file, és a következő értékeket állitottam be rajta:
 sonar.projectKey=my:UnitySteer
 sonar.projectName=Unity Steer
