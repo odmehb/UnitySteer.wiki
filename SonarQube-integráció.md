@@ -36,3 +36,13 @@ sonar.projectVersion=1.0
 sonar.sources=.
 
 Mivel a sources a . elérési útra mutat, ezért a project gyökerébe helyeztem el a file-t.
+
+Igy, hogy a környezet készen áll, már csak 3 parancsot kell kiadni, és elkészül az analizis. Elöször el kell inditani az analyzert:
+
+SonarQube.Scanner.MSBuild.exe begin
+
+Majd a buildet
+MSBuild.exe /t:Rebuild
+
+És végül leállitjuk a sonar scannert:
+SonarQube.Scanner.MSBuild.exe end
