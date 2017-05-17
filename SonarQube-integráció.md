@@ -46,3 +46,4 @@ MSBuild.exe /t:Rebuild
 
 És végül leállitjuk a sonar scannert:
 SonarQube.Scanner.MSBuild.exe end
+![](http://imgur.com/a/cy9m0)
