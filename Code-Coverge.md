@@ -9,3 +9,7 @@ Végül a JetBrains által gyártott dotCover programot használtuk, ami a .Net 
 
 A dotCover telepítése után a VisualStudio-ba integrálódik, és ezzel új panelekhez férhetünk hozzá.
 A program automatikusan megjeleníti a tesztek fedését és az együttes százalékot.
+
+![Elölnézet](http://i.imgur.com/C4ZJ5av.png)
+
+![Elölnézet](http://i.imgur.com/bsq9iWC.png)
